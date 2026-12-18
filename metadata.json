@@ -1,0 +1,6 @@
+{
+  "name": "Ramsha Sindhu",
+  "description": "Minimal luxury fashion, beauty, lifestyle editorial, and curated affiliate shopping by Ramsha Sindhu.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
